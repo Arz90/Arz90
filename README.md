@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy Adrián Romero 👋
 
-<!--
-**Arz90/Arz90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador Full Stack** especializado en PHP y JavaScript. Trabajo en IMTLazarus, en productos para el sector educativo: aplicaciones web, extensiones de Chrome e integraciones con IA.
 
-Here are some ideas to get you started:
+🌐 [devromero.com](https://devromero.com) · 💼 [LinkedIn](https://linkedin.com/in/adrian-romero-zamora)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Mi día a día
+PHP · JavaScript · MariaDB / MySQL · jQuery · Bootstrap · Git
+
+### Multiplataforma e integraciones
+Extensiones de Chrome (MV3) · PWA · iOS (WKWebView) · APIs REST · WebSockets · IA
+
+### Proyectos personales
+Aquí exploro lenguajes y herramientas fuera de mi día a día:
+
+- **[factory-cards](https://github.com/Arz90/factory-cards)** · Tienda online de cartas coleccionables con Laravel (en desarrollo)
+- **[PDM-Rutine](https://github.com/Arz90/PDM-Rutine)** · App de mantenimientos técnicos con Flutter
+- **[talentdock](https://github.com/Arz90/talentdock)** · Extensión de Chrome para guardar contactos de LinkedIn en Google Sheets
